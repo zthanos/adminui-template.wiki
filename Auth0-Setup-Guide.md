@@ -1,5 +1,3 @@
-Auth0 Setup Guide
-=================
 
 This guide walks you through configuring Auth0 as your OpenID Connect identity provider for the Vue 3 Admin Template.
 
